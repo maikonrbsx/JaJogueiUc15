@@ -1,0 +1,25 @@
+
+# Artefatos de compilacao Maven
+/target/
+*.class
+*.jar
+
+# Configuracoes privadas do NetBeans
+/nbproject/private/
+/nb-configuration.xml
+
+# Credenciais e dados sensiveis
+/usuarios.txt
+.env
+.env.*
+*.sql
+*.log
+
+# Arquivos temporarios
+*.tmp
+*.bak
+
+# Arquivos do sistema operacional
+Thumbs.db
+Desktop.ini
+.DS_Store
